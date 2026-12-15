@@ -80,6 +80,7 @@ RAG · MCP · Pinecone · LLM APIs · Apache Spark · REST APIs
 | Work | Status |
 |:---|:---|
 | **Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation** — Rifat Bin Reza, Md Ahadul Haque Suvo and Atair Rahman Alvi | Accepted, *Neuroscience Informatics* (Elsevier), 2026. [DOI](https://doi.org/10.1016/j.neuri.2026.100315) · [SCImago 2025 Q1: Health Information Management](https://www.scimagojr.com/journalsearch.php?q=21101257876&tip=sid) |
+| **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** — Md Ahadul Haque Suvo and Mohana Chowdhury | First-author conference paper, accepted at **IEEE WIECON-ECE 2026** (Paper ID 93, TS 22: Biosignal Analysis & Sleep Health). [Official conference program, p. 23](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-/blob/main/paper.pdf) · [Code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
 | **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | First-author [arXiv preprint](https://arxiv.org/abs/2610.33892) |
 | **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | Co-authored [arXiv preprint](https://arxiv.org/abs/2610.14593) |
 | **ALTA 2026 Shared Task — Team BrainPool** | Reported ninth-place finish; sentiment and sarcasm classification. [Task overview](https://www.alta.asn.au/) |
