@@ -2,18 +2,19 @@
 
 **Machine Learning Engineering · MLOps · Applied AI Research**
 
+<!-- STREAK_START -->
+<h2 align="center">🔥 495-day coding streak</h2>
+<p align="center">
+  <a href="https://github.com/shovo896?tab=overview">
+    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-495%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="495-day GitHub contribution streak" width="300" />
+  </a>
+</p>
+<p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>
+<!-- STREAK_END -->
+
 Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh. I build ML systems across data preparation, model development, evaluation, API serving and cloud deployment, with research interests in wireless AI and biomedical signal processing.
 
 [LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) · [Email](mailto:suvo.10info@gmail.com) · [Portfolio](https://deft-choux-9ff069.netlify.app/) · [All repositories](https://github.com/shovo896?tab=repositories)
-
-<!-- STREAK_START -->
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/CURRENT%20STREAK-495%20DAYS-FF5722?style=for-the-badge&labelColor=0D1117"
-    alt="GitHub Coding Streak"
-  />
-</p>
-<!-- STREAK_END -->
 
 **Open to:** AI/ML engineering, MLOps, research engineering and software engineering roles.
 
