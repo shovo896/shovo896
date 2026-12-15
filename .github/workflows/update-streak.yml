@@ -128,13 +128,15 @@ jobs:
 
           replacement = (
               "<!-- STREAK_START -->\n"
+              f'<h2 align="center">🔥 {streak}-day coding streak</h2>\n'
               '<p align="center">\n'
-              "  <img\n"
-              '    src="https://img.shields.io/badge/CURRENT%20STREAK-'
-              f'{streak}%20DAYS-FF5722?style=for-the-badge&labelColor=0D1117"\n'
-              '    alt="GitHub Coding Streak"\n'
-              "  />\n"
-              "</p>\n"
+              '  <a href="https://github.com/shovo896?tab=overview">\n'
+              '    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-'
+              f'{streak}%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" '
+              f'alt="{streak}-day GitHub contribution streak" width="300" />\n'
+              '  </a>\n'
+              '</p>\n'
+              '<p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>\n'
               "<!-- STREAK_END -->"
           )
 
