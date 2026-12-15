@@ -4,73 +4,86 @@
   </a>
 </p>
 
-<h1 align="center">👨‍💻 Ahadul Haque Shovo</h1>
-
-<h3 align="center">
-AI/ML Engineer • Avionics Engineer • Researcher 
-</h3>
+<h1 align="center">Md Ahadul Haque Suvo</h1>
+<h3 align="center">AI/ML Engineer · Applied ML Researcher · Avionics Engineering</h3>
 
 <p align="center">
-  <i>“Life is unjust, one has to accept it as such.”</i>
+  <a href="https://www.linkedin.com/in/ahadul-haque-shovo-071483379/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:suvo.10info@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://deft-choux-9ff069.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge" alt="Portfolio" /></a>
 </p>
+
+<!-- STREAK_START -->
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/CURRENT%20STREAK-495%20DAYS-FF5722?style=for-the-badge&labelColor=0D1117"
+    alt="GitHub Coding Streak"
+  />
+</p>
+<!-- STREAK_END -->
+
+## About me
+
+I am an Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh, working at the intersection of AI, machine learning, signal processing and software engineering.
+
+My focus is building practical ML systems: from data ingestion and experimentation to model serving, cloud infrastructure and reproducible deployment. I am open to **AI/ML engineering, MLOps, research engineering and software engineering opportunities**, as well as applied research collaboration.
+
+## Research & achievements
+
+- **Elsevier journal paper (accepted):** Rifat Bin Reza, Md Ahadul Haque Suvo and Atair Rahman Alvi, “Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation,” *Neuroscience Informatics*, 2026. [DOI](https://doi.org/10.1016/j.neuri.2026.100315) · [Journal ranking](https://www.scimagojr.com/journalsearch.php?q=21101257876&tip=sid) — Q1 in Health Information Management (SCImago 2025).
+- **ALTA 2026 Shared Task:** Team BrainPool — reported ninth-place finish in sentiment and sarcasm classification. [Task overview](https://www.alta.asn.au/).
+- **Wireless AI research:** Multimodal future beam prediction using visual, positional and historical beam information. [First-author preprint](https://arxiv.org/abs/2610.33892) · [Co-authored preprint](https://arxiv.org/abs/2610.14593).
+
+## Featured industry projects
+
+| Project | Engineering focus |
+|---|---|
+| [Bisshaon Global Mobility Analyzer](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | End-to-end ML pipeline, schema validation, drift analysis, FastAPI, Docker, AWS and CI/CD. Educational prototype. |
+| [Mindvault](https://github.com/shovo896/Mindvault) | Document-grounded question answering, retrieval, LLM integration and containerized deployment. |
+| [NeuroCardioTwin](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support prototype, signal validation, model inference and retrieval-grounded explanations. Not for clinical use. |
+| [ThoraxGuard](https://github.com/shovo896/ThoraxGuard) | CT image classification prototype, TensorFlow/Keras, Flask API, DVC, Docker and AWS deployment workflow. Not for clinical use. |
+| [Customer Churn Prediction](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system) | ML pipeline, feature engineering, Optuna, MLflow, DVC and FastAPI. |
+| [YouTube Sentiment Insights](https://github.com/shovo896/Youtube_Sentiment_Insights) | NLP experiments, DVC pipeline, Flask API and browser extension. |
+| [Neural Semantic Matching Protocol](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) | PDF processing, Streamlit, LLM APIs and MCP tool integration. |
+| [Code Documentation Search](https://github.com/shovo896/Code-Documentation-Search) | Retrieval over public code repositories using embeddings, Pinecone and Gradio. |
+
+## Selected research repositories
+
+| Repository | Research focus |
+|---|---|
+| [Sleep Disorder Classification](https://github.com/shovo896/sleep_data_analysis_bracu) | Explainable ensemble modeling, evaluation notebooks and sleep-health analysis. Includes earlier experiments and app prototypes. |
+| [SiteMamba](https://github.com/shovo896/SiteMamba) | Multi-site PPG heart-rate estimation with state-space models, participant-level evaluation and ablation. |
+| [Bellman-Guided Warm Search for ECG Forecasting](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) | LSTM architecture search, validation-gated checkpoint reuse and multi-seed ECG5000 experiments. |
+| [Continual Learning](https://github.com/shovo896/Continual-Learning) | Catastrophic forgetting, replay-based learning and regularization experiments. |
+| [Bangla Hate Speech Detection](https://github.com/shovo896/Hate-speech-recognization-against-woman-with-bangla-dataset-and-NLP-) | Bangla text classification, imbalanced evaluation and API prototype. |
+
+## Technical stack
+
+### MLOps, Cloud & Backend
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahadul-haque-shovo-071483379/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:suvo.10info@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/shovo896">
-    <img src="https://img.shields.io/badge/GitHub-shovo896-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
 </p>
 
-🚀 About Me
-
-I work at the intersection of Artificial Intelligence, Machine Learning, Signal Processing, Radar Systems, Wireless Communication, Avionics, and Embedded Systems.
-
-🎓 Avionics Engineer
-
-🤖 AI / ML Engineer
-
-🔬 Researcher in AI, Signal Processing, and Wireless Intelligence
-
-🛰️ Interested in UAV, Radar, mmWave Beamforming, and TinyML
-
-💻 Skilled in Python, MATLAB, C, C++, Java, and Embedded Systems
+### Generative AI, Data & Application Development
 
 <p align="center">
-  <b>Data → Signals → Algorithms → Intelligence → Hardware → Real-World Systems</b>
+  <img src="https://img.shields.io/badge/RAG-5B21B6?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/MCP-202020?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/Pinecone-202020?style=for-the-badge" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
-🔬 Research Interests
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Research-6C63FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-AI-FF6F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-CV-5C3EE8?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Radar-Signal%20Processing-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/mmWave-Beamforming-1565C0?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UAV-Intelligence-455A64?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-RL-8E44AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Explainable%20AI-XAI-FF9800?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TinyML-Edge%20AI-00695C?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Remote%20Sensing-Geospatial%20AI-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Digital%20Twin-Simulation-0277BD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embedded%20AI-Hardware-795548?style=for-the-badge" />
-</p>
-
-🧠 AI & Machine Learning Stack
+### AI & Machine Learning
 
 <p align="center">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
@@ -88,7 +101,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/TinyML-00695C?style=for-the-badge" />
 </p>
 
-💻 Programming Languages
+### Programming Languages
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -98,7 +111,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/MATLAB-FF8000?style=for-the-badge" />
 </p>
 
-📊 Data Science & Scientific Computing
+### Data Science & Scientific Computing
 
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -109,7 +122,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/Graphviz-Visualization-2596BE?style=for-the-badge" />
 </p>
 
-📡 Signal Processing & Wireless AI
+### Signal Processing & Wireless AI
 
 <p align="center">
   <img src="https://img.shields.io/badge/Digital%20Signal%20Processing-DSP-00695C?style=for-the-badge" />
@@ -125,7 +138,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/6G-Research-4527A0?style=for-the-badge" />
 </p>
 
-🛰️ Avionics & Embedded Systems
+### Avionics & Embedded Systems
 
 <p align="center">
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
@@ -140,7 +153,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/Sensor%20Systems-Embedded-455A64?style=for-the-badge" />
 </p>
 
-🌍 Remote Sensing & Simulation
+### Remote Sensing & Simulation
 
 <p align="center">
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-34A853?style=for-the-badge&logo=googleearth&logoColor=white" />
@@ -149,7 +162,7 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/Digital%20Twin-4527A0?style=for-the-badge" />
 </p>
 
-🛠️ Tools & Platforms
+### Tools & Platforms
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -171,77 +184,25 @@ I work at the intersection of Artificial Intelligence, Machine Learning, Signal 
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
 </p>
 
-🔥 GitHub Coding Streak
+## Courses, workshops & continuous learning
 
-<!-- STREAK_START -->
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/CURRENT%20STREAK-494%20DAYS-FF5722?style=for-the-badge&labelColor=0D1117"
-    alt="GitHub Coding Streak"
-  />
-</p>
-<!-- STREAK_END -->
+My public coursework and hands-on practice include the following learning repositories:
 
-<p align="center">
-  <b>Consistency • Research • Engineering • Continuous Learning</b>
-</p>
+- [Machine Learning — Phitron](https://github.com/shovo896/Machine_learning_phitron)
+- [Deep Learning — Phitron](https://github.com/shovo896/Deep-Learning-Phitron)
+- [MLOps Lab Projects](https://github.com/shovo896/Lab_project_MLOps)
+- [Data Structures & Algorithms](https://github.com/shovo896/DSA)
+- [SQL Practice](https://github.com/shovo896/sql_leetcode_50)
+- [MATLAB & University Labs](https://github.com/shovo896/Matlab-Uni-Lab)
 
-🎯 Current Focus
+<!-- Add completed workshop titles, dates, providers and public certificate links here after confirmation. -->
 
-AI-Assisted Radar Signal Processing
+## Current research interests
 
-UAV mmWave Beam Prediction & Beam Tracking
+Wireless AI and 6G UAV communications · Biomedical signal processing · Explainable and continual learning · State-space models · Radar and embedded AI · Digital twins and remote sensing.
 
-Deep Learning for Wireless Communications
+## Let's connect
 
-MIMO Radar Intelligence
+I welcome industry opportunities, open-source collaboration and research projects in machine learning, MLOps, applied AI and intelligent engineering systems.
 
-TinyML & Embedded AI
-
-Explainable Artificial Intelligence
-
-Remote Sensing & Geospatial AI
-
-Digital Twin & Engineering Simulation
-
-Intelligent Avionics Systems
-
-🤝 Open for Collaboration
-
-I am open to collaboration in:
-
-Artificial Intelligence
-
-Machine Learning
-
-Radar & Signal Processing
-
-Wireless AI
-
-UAV Systems
-
-TinyML & IoT
-
-Remote Sensing
-
-Embedded AI
-
-📫 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahadul-haque-shovo-071483379/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ahadul%20Haque%20Shovo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:suvo.10info@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/shovo896">
-    <img src="https://img.shields.io/badge/GitHub-shovo896-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<h3 align="center">✨ Engineering Meets Artificial Intelligence ✨</h3>
-
-<p align="center">
-  <b>Building intelligent systems with data, signals, algorithms, and avionics.</b>
-</p>
+**[LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) · [Email](mailto:suvo.10info@gmail.com) · [Portfolio](https://deft-choux-9ff069.netlify.app/) · [All repositories](https://github.com/shovo896?tab=repositories)**
