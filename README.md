@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahadul-haque-shovo-071483379/">
-    <img src="https://github.com/shovo896/shovo896/blob/main/shovo_github.png?raw=true" alt="Ahadul Haque Shovo Banner" width="100%" />
-  </a>
-</p>
-
 <h1 align="center">Md Ahadul Haque Suvo</h1>
 <h3 align="center">AI/ML Engineer · Applied ML Researcher · Avionics Engineering</h3>
 
