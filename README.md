@@ -83,7 +83,7 @@ RAG · MCP · Pinecone · LLM APIs · Apache Spark · REST APIs
 | **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** — Md Ahadul Haque Suvo and Mohana Chowdhury | First-author conference paper, accepted at **IEEE WIECON-ECE 2026** (Paper ID 93, TS 22: Biosignal Analysis & Sleep Health). [Official conference program, p. 23](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-/blob/main/paper.pdf) · [Code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
 | **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | First-author [arXiv preprint](https://arxiv.org/abs/2610.33892) |
 | **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | Co-authored [arXiv preprint](https://arxiv.org/abs/2610.14593) |
-| **ALTA 2026 Shared Task — Team BrainPool** | Reported ninth-place finish; sentiment and sarcasm classification. [Task overview](https://www.alta.asn.au/) |
+| **ALTA 2026 Shared Task — Team BrainPool** (VASE: Variety-Aware Selective Ensembling) | **9th worldwide on the official test leaderboard** · score **0.8480** · submission `948573` under team member `rifat_bin_reza`. Joint sentiment and sarcasm classification in Australian and British English. [Official CodaBench results (select Test)](https://www.codabench.org/competitions/17681/#/results-tab) · [Task description](https://www.alta.asn.au/events/sharedtask2026/description.html) |
 
 ### Research code
 
