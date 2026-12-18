@@ -3,10 +3,10 @@
 **Machine Learning Engineering · MLOps · Applied AI Research**
 
 <!-- STREAK_START -->
-<h2 align="center">🔥 496-day coding streak</h2>
+<h2 align="center">🔥 497-day coding streak</h2>
 <p align="center">
   <a href="https://github.com/shovo896?tab=overview">
-    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-496%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="496-day GitHub contribution streak" width="300" />
+    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-497%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="497-day GitHub contribution streak" width="300" />
   </a>
 </p>
 <p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>
