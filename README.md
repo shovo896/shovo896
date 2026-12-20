@@ -28,16 +28,27 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 
 ## Featured engineering projects
 
-Projects are ordered to show backend and ML deployment work first, followed by applied ML and avionics engineering.
+End-to-end ML, backend systems, and generative AI applications.
 
-| Project | Engineering work | Stack |
+| Project | Implementation | Automation |
 |:---|:---|:---|
-| [MLOps Backend Lab](https://github.com/shovo896/Lab_project_MLOps) | Backend service setup with relational storage, caching, and database migrations. | FastAPI · PostgreSQL · Redis · SQLAlchemy · Alembic |
-| [Income Prediction and Deployment](https://github.com/shovo896/income_prdiction_with-full-deployment) | Applied ML project covering income prediction and deployment practice. | Machine learning · model deployment |
-| [Iris Classification API](https://github.com/shovo896/GaussianNB_Irish_species-with-fast-api) | Serves a Gaussian Naive Bayes classifier through a web API. | Python · scikit-learn · FastAPI |
-| [Fraud Detection](https://github.com/shovo896/fraud-detection) | Handles class imbalance with SMOTE and compares tree-based classifiers using ROC-AUC and F1. | Python · scikit-learn · SMOTE |
-| [Software-Defined Radar Simulation](https://github.com/shovo896/Software-Defined-Radar-SDRadar-Simulation-in-Python) | Simulates target echoes and estimates range and velocity from signal delay and Doppler shift. | Python · NumPy · Matplotlib · DSP |
-| [Student Performance Analyzer](https://github.com/shovo896/student-performance-analyzer) | Builds sample student data, analyzes performance, and presents plots in an offline desktop app. | Python · pandas · NumPy · Matplotlib · Tkinter |
+| [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | Data ingestion, schema validation, drift reporting, model evaluation, FastAPI, and AWS. Educational prototype. | [Build · smoke test · deploy](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
+| [**Customer Churn Prediction**](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system) | Feature engineering, model selection, Optuna, MLflow, DVC, and API inference. | [Pipeline CI · API tests](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system/actions/workflows/ml_pipeline.yml) |
+| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document retrieval, LLM integration, web interface, and Docker packaging. | [Docker build · EC2 deployment](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
+| [**ThoraxGuard**](https://github.com/shovo896/ThoraxGuard) | TensorFlow/Keras image classification, Flask API, DVC, Docker, and AWS ECR. Research prototype; not for clinical use. | [Build · deploy · health check](https://github.com/shovo896/ThoraxGuard/actions/workflows/main.yaml) |
+| [**NeuroCardioTwin**](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support system, signal validation, model inference, and grounded explanations. Not for clinical use. | [Source code](https://github.com/shovo896/NeuroCardioTwin) |
+
+<details>
+<summary><strong>More engineering projects</strong></summary>
+
+| Project | Implementation |
+|:---|:---|
+| [YouTube Sentiment Insights](https://github.com/shovo896/Youtube_Sentiment_Insights) | NLP experiments, DVC, Flask API, and browser extension |
+| [Neural Semantic Matching Protocol](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) | Resume parsing, LLM integration, Streamlit, and MCP tooling |
+| [Code Documentation Search](https://github.com/shovo896/Code-Documentation-Search) | Embeddings, Pinecone, Gradio, and retrieval over repositories |
+| [Sohai](https://github.com/shovo896/Sohai-A_medical_solution) | Medical-information chatbot prototype with [Docker and EC2 deployment workflow](https://github.com/shovo896/Sohai-A_medical_solution/actions/workflows/cicd.yaml) |
+
+</details>
 
 ## Research & achievements
 
