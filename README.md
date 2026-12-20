@@ -26,16 +26,18 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 <p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>
 <!-- STREAK_END -->
 
-## Selected projects
+## Featured engineering projects
 
-| Project | What it demonstrates |
-|:---|:---|
-| [MLOps Backend Lab](https://github.com/shovo896/Lab_project_MLOps) | FastAPI service setup with PostgreSQL, Redis, SQLAlchemy, and Alembic. |
-| [Software-Defined Radar Simulation](https://github.com/shovo896/Software-Defined-Radar-SDRadar-Simulation-in-Python) | Python simulation using chirp signals, matched filtering, delay, and Doppler analysis to estimate target distance and velocity. |
-| [Fraud Detection](https://github.com/shovo896/fraud-detection) | Transaction classification, class-imbalance handling with SMOTE, and evaluation with ROC-AUC and F1. |
-| [Income Prediction and Deployment](https://github.com/shovo896/income_prdiction_with-full-deployment) | An applied ML project focused on prediction and deployment. |
-| [Iris Classification API](https://github.com/shovo896/GaussianNB_Irish_species-with-fast-api) | A Gaussian Naive Bayes classification project exposed through FastAPI. |
-| [Student Performance Analyzer](https://github.com/shovo896/student-performance-analyzer) | A Python desktop app for generating sample student data, analyzing it with pandas, and visualizing results. |
+Projects are ordered to show backend and ML deployment work first, followed by applied ML and avionics engineering.
+
+| Project | Engineering work | Stack |
+|:---|:---|:---|
+| [MLOps Backend Lab](https://github.com/shovo896/Lab_project_MLOps) | Backend service setup with relational storage, caching, and database migrations. | FastAPI · PostgreSQL · Redis · SQLAlchemy · Alembic |
+| [Income Prediction and Deployment](https://github.com/shovo896/income_prdiction_with-full-deployment) | Applied ML project covering income prediction and deployment practice. | Machine learning · model deployment |
+| [Iris Classification API](https://github.com/shovo896/GaussianNB_Irish_species-with-fast-api) | Serves a Gaussian Naive Bayes classifier through a web API. | Python · scikit-learn · FastAPI |
+| [Fraud Detection](https://github.com/shovo896/fraud-detection) | Handles class imbalance with SMOTE and compares tree-based classifiers using ROC-AUC and F1. | Python · scikit-learn · SMOTE |
+| [Software-Defined Radar Simulation](https://github.com/shovo896/Software-Defined-Radar-SDRadar-Simulation-in-Python) | Simulates target echoes and estimates range and velocity from signal delay and Doppler shift. | Python · NumPy · Matplotlib · DSP |
+| [Student Performance Analyzer](https://github.com/shovo896/student-performance-analyzer) | Builds sample student data, analyzes performance, and presents plots in an offline desktop app. | Python · pandas · NumPy · Matplotlib · Tkinter |
 
 ## Research & achievements
 
