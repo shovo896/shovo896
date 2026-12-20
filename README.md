@@ -17,7 +17,7 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 ## Contribution streak
 
 <!-- STREAK_START -->
-<h2 align="center">🔥 499-day GitHub contribution streak</h2>
+<h2 align="center">🔥 499-day coding streak</h2>
 <p align="center">
   <a href="https://github.com/shovo896?tab=overview">
     <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-499%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="499-day GitHub contribution streak" width="300" />
