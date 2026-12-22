@@ -51,15 +51,19 @@ End-to-end ML, backend systems, and generative AI applications.
 
 ## Web development projects
 
-Web apps, dashboards, and user-facing interfaces.
-
-| Project | What it shows |
-|:---|:---|
-| [**Personal portfolio**](https://deft-choux-9ff069.netlify.app/) | Live portfolio website. |
-| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | Browser-based support inbox with ticket review, a FastAPI backend, and SQLite storage. [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) |
-| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat workspace with a browser interface and Docker deployment workflow. [CI/CD workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
-| [**GDP Dashboard**](https://github.com/shovo896/gdp-dashboard) | Streamlit dashboard with a [live demo](https://gdp-dashboard-template.streamlit.app/). |
-| [**To-Do List App**](https://github.com/shovo896/To-Do-List-App) | To-do list application. |
+| Project | What it is | Demo |
+|:---|:---|:---|
+| [**Twitter Clone**](https://github.com/shovo896/TwitrerClone) | ASP.NET Core project with API, application, infrastructure, domain, tests, and a frontend. | [Repository](https://github.com/shovo896/TwitrerClone) |
+| [**Node.js Blog**](https://github.com/shovo896/NodeJs_blog) | Blog application built with Node.js. | [Live app](https://node-js-blog-7uwdme5lq-ahadul-haque-shovos-projects.vercel.app/) |
+| [**FastAPI Blog**](https://github.com/shovo896/Create-Blog-with-Fastapi) | Blog project built with FastAPI. | [API docs](https://fastapi-blog-1zal.onrender.com/docs) |
+| [**Personal Portfolio**](https://github.com/shovo896/my_portfolio) | Personal portfolio website. | [Live portfolio](https://deft-choux-9ff069.netlify.app/) |
+| [**Prochchhod**](https://github.com/shovo896/Prochchhod) | React assignment-cover generator using React-PDF and Chakra UI. | [Live app](https://prochchhod.vercel.app/) |
+| [**GDP Dashboard**](https://github.com/shovo896/gdp-dashboard) | Streamlit dashboard for country GDP data. | [Live app](https://gdp-dashboard-template.streamlit.app/) |
+| [**To-Do List App**](https://github.com/shovo896/To-Do-List-App) | To-do list web app. | [Repository](https://github.com/shovo896/To-Do-List-App) |
+| [**Tailwind CSS Project**](https://github.com/shovo896/Tailwind-css-project) | HTML and Tailwind CSS website project. | [Repository](https://github.com/shovo896/Tailwind-css-project) |
+| [**Tour 360**](https://github.com/shovo896/Tour-360) | 360° tour project and design files. | [Repository](https://github.com/shovo896/Tour-360) |
+| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | Browser-based support inbox with ticket review, FastAPI, and SQLite. | [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) |
+| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat workspace with a browser interface. | [CI/CD workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
 
 ## Research & achievements
 
