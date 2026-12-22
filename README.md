@@ -32,10 +32,8 @@ End-to-end ML, backend systems, and generative AI applications.
 
 | Project | Implementation | Automation |
 |:---|:---|:---|
-| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | AI-assisted support inbox using Qwen3-0.6B, FastAPI, and SQLite; analyzes ticket category, sentiment, urgency, and summary, with agent review and feedback. | [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) |
 | [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | Data ingestion, schema validation, drift reporting, model evaluation, FastAPI, and AWS. Educational prototype. | [Build · smoke test · deploy](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
 | [**Customer Churn Prediction**](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system) | Feature engineering, model selection, Optuna, MLflow, DVC, and API inference. | [Pipeline CI · API tests](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system/actions/workflows/ml_pipeline.yml) |
-| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document retrieval, LLM integration, web interface, and Docker packaging. | [Docker build · EC2 deployment](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
 | [**ThoraxGuard**](https://github.com/shovo896/ThoraxGuard) | TensorFlow/Keras image classification, Flask API, DVC, Docker, and AWS ECR. Research prototype; not for clinical use. | [Build · deploy · health check](https://github.com/shovo896/ThoraxGuard/actions/workflows/main.yaml) |
 | [**NeuroCardioTwin**](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support system, signal validation, model inference, and grounded explanations. Not for clinical use. | [Source code](https://github.com/shovo896/NeuroCardioTwin) |
 
@@ -50,6 +48,18 @@ End-to-end ML, backend systems, and generative AI applications.
 | [Sohai](https://github.com/shovo896/Sohai-A_medical_solution) | Medical-information chatbot prototype with [Docker and EC2 deployment workflow](https://github.com/shovo896/Sohai-A_medical_solution/actions/workflows/cicd.yaml) |
 
 </details>
+
+## Web development projects
+
+Web apps, dashboards, and user-facing interfaces.
+
+| Project | What it shows |
+|:---|:---|
+| [**Personal portfolio**](https://deft-choux-9ff069.netlify.app/) | Live portfolio website. |
+| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | Browser-based support inbox with ticket review, a FastAPI backend, and SQLite storage. [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) |
+| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat workspace with a browser interface and Docker deployment workflow. [CI/CD workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
+| [**GDP Dashboard**](https://github.com/shovo896/gdp-dashboard) | Streamlit dashboard with a [live demo](https://gdp-dashboard-template.streamlit.app/). |
+| [**To-Do List App**](https://github.com/shovo896/To-Do-List-App) | To-do list application. |
 
 ## Research & achievements
 
