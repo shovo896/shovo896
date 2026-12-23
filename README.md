@@ -2,6 +2,14 @@
 
 Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh. I build practical machine learning projects and research systems, with interests in reliable ML, reproducible experimentation, biomedical signals, and wireless communications.
 
+## 🏅 ALTA 2026 — 9th Worldwide
+
+**Team BrainPool · Official test score: 0.8480**
+
+Built a reproducible supercomputing workflow for the ALTA video-empathy neural architecture search work on Pawsey Setonix: PyTorch with ROCm/HIP on AMD Instinct MI250X, GPU scheduling and batch execution with Slurm, and a Python launcher for JupyterLab over an SSH tunnel.
+
+[Official leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task description](https://www.alta.asn.au/events/sharedtask2026/description.html) · [Pawsey Setonix workflow repository](https://github.com/shovo896/ALTA-Pawsey-HPC-Workflow)
+
 **Open to:** Junior and internship roles in ML/AI engineering, MLOps, data science, and research engineering.
 
 [LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) · [Email](mailto:suvo10.info@gmail.com) · [Portfolio](https://deft-choux-9ff069.netlify.app/) · [Repositories](https://github.com/shovo896?tab=repositories)
