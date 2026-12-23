@@ -1,5 +1,3 @@
-# Md Ahadul Haque Suvo
-
 **Machine Learning Engineering · Applied AI · MLOps**
 
 Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh. I build practical machine learning projects and research systems, with interests in reliable ML, reproducible experimentation, biomedical signals, and wireless communications.
