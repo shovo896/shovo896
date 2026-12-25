@@ -1,79 +1,64 @@
-**Machine Learning Engineering · Applied AI · MLOps**
+# Md Ahadul Haque Suvo
 
-Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh. I build practical machine learning projects and research systems, with interests in reliable ML, reproducible experimentation, biomedical signals, and wireless communications.
+**Machine Learning Engineering · Applied AI · Research Engineering**
 
-## 🏅 ALTA 2026 — 9th Worldwide
+Avionics Engineering undergraduate at Aviation and Aerospace University Bangladesh, building practical ML systems for wireless communications, biomedical signals, and AI-enabled applications. I focus on reproducible experiments, careful evaluation, and usable Python services.
 
-**Team BrainPool · Official test score: 0.8480**
+[LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) · [Email](mailto:suvo10.info@gmail.com) · [Portfolio](https://deft-choux-9ff069.netlify.app/) · [GitHub repositories](https://github.com/shovo896?tab=repositories)
 
-Built a reproducible supercomputing workflow for the ALTA video-empathy neural architecture search work on Pawsey Setonix: PyTorch with ROCm/HIP on AMD Instinct MI250X, GPU scheduling and batch execution with Slurm, and a Python launcher for JupyterLab over an SSH tunnel.
+## Highlights
 
-[Official leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task description](https://www.alta.asn.au/events/sharedtask2026/description.html) · [Pawsey Setonix workflow repository](https://github.com/shovo896/ALTA-Pawsey-HPC-Workflow)
+| Achievement | Evidence |
+|:---|:---|
+| **Q1 Elsevier journal paper** | Co-author of “Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation,” accepted in *Neuroscience Informatics* (2026). [DOI](https://doi.org/10.1016/j.neuri.2026.100315) |
+| **ALTA 2026 Shared Task — 9th worldwide** | Team BrainPool; official test score **0.8480**. The work includes a reproducible Pawsey Setonix workflow using PyTorch, ROCm/HIP, AMD Instinct MI250X, Slurm, and Jupyter over SSH. [Leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task](https://www.alta.asn.au/events/sharedtask2026/description.html) · [Workflow repo](https://github.com/shovo896/ALTA-Pawsey-HPC-Workflow) |
 
 **Open to:** Junior and internship roles in ML/AI engineering, MLOps, data science, and research engineering.
 
-[LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) · [Email](mailto:suvo10.info@gmail.com) · [Portfolio](https://deft-choux-9ff069.netlify.app/) · [Repositories](https://github.com/shovo896?tab=repositories)
-
-## Technical stack
-
-![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-334155?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-334155?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-334155?style=flat-square&logo=pandas&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-334155?style=flat-square&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-334155?style=flat-square&logo=dvc&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square&logo=amazonwebservices&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=mysql&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-334155?style=flat-square&logo=matlab&logoColor=white)
-
-**Also:** C/C++, Git, Linux, Streamlit, OpenCV, signal processing, reinforcement learning, explainable AI, REST APIs, and experiment tracking.
-
-## Contribution streak
-
-<!-- STREAK_START -->
-<h2 align="center">🔥 504-day coding streak</h2>
-<p align="center">
-  <a href="https://github.com/shovo896?tab=overview">
-    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-504%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="504-day GitHub contribution streak" width="300" />
-  </a>
-</p>
-<p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>
-<!-- STREAK_END -->
-
 ## Featured engineering projects
 
-End-to-end ML, backend systems, and generative AI applications.
-
-| Project | Implementation | Automation |
+| Project | What it delivers | Evidence |
 |:---|:---|:---|
-| [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | Data ingestion, schema validation, drift reporting, model evaluation, FastAPI, and AWS. Educational prototype. | [Build · smoke test · deploy](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
-| [**Customer Churn Prediction**](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system) | Feature engineering, model selection, Optuna, MLflow, DVC, and API inference. | [Pipeline CI · API tests](https://github.com/shovo896/Customer-churn-prediction-end-to-end-ml-system/actions/workflows/ml_pipeline.yml) |
-| [**ThoraxGuard**](https://github.com/shovo896/ThoraxGuard) | TensorFlow/Keras image classification, Flask API, DVC, Docker, and AWS ECR. Research prototype; not for clinical use. | [Build · deploy · health check](https://github.com/shovo896/ThoraxGuard/actions/workflows/main.yaml) |
-| [**NeuroCardioTwin**](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support system, signal validation, model inference, and grounded explanations. Not for clinical use. | [Source code](https://github.com/shovo896/NeuroCardioTwin) |
+| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | FastAPI support inbox that classifies ticket category, sentiment, and urgency, writes a short summary, and lets agents correct labels for feedback. Uses Qwen3-0.6B and SQLite. | [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) · [Example](https://github.com/shovo896/TriageWeave#example) |
+| [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | End-to-end ML service with data validation, drift reporting, model evaluation, FastAPI prediction UI, Docker, S3 model storage, and an EC2 deployment workflow. | [Build and deploy workflow](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
+| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat for PDF/TXT files up to 25 MB, with local chunk storage, retrieval, a chat UI, Docker packaging, and an EC2 deployment workflow. | [Quick start and API examples](https://github.com/shovo896/Mindvault#quick-start) · [Deployment workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
+
+## Research and papers
+
+| Work | Status or evidence |
+|:---|:---|
+| [**PULSR-Aero**](https://github.com/shovo896/PULSR-Aero) | Synthetic doubly-selective OFDM receiver study. The repository reports five-seed summary results and a verification script. Its synthetic evaluation table reports BER 0.045427 vs. 0.048743, synthetic TDL-A BER 0.005492 vs. 0.008837, and soft-Viterbi BLER 0.194922 vs. 0.257422 against the listed matched-transformer baseline. [Results and protocol](https://github.com/shovo896/PULSR-Aero#inspect-the-results) |
+| [**Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting**](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) | First-author paper accepted at IEEE WIECON-ECE 2026; the repository includes the paper and ECG5000 experiment notebook. [Conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
+| [**SiteMamba**](https://github.com/shovo896/SiteMamba) | PPG heart-rate estimation research code with subject-independent evaluation. |
+| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** — A. Suvo, M. Azam, and S. Islam | Under review at *PLOS ONE*; bioRxiv v1 preprint. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
+| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
+| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
 
 <details>
 <summary><strong>More engineering projects</strong></summary>
 
-| Project | Implementation |
-|:---|:---|
-| [YouTube Sentiment Insights](https://github.com/shovo896/Youtube_Sentiment_Insights) | NLP experiments, DVC, Flask API, and browser extension |
-| [Neural Semantic Matching Protocol](https://github.com/shovo896/Neural-Semantic-matching-Protocol-for-Real-time-Job-Interoperability) | Resume parsing, LLM integration, Streamlit, and MCP tooling |
-| [Code Documentation Search](https://github.com/shovo896/Code-Documentation-Search) | Embeddings, Pinecone, Gradio, and retrieval over repositories |
-| [Sohai](https://github.com/shovo896/Sohai-A_medical_solution) | Medical-information chatbot prototype with [Docker and EC2 deployment workflow](https://github.com/shovo896/Sohai-A_medical_solution/actions/workflows/cicd.yaml) |
+- [ThoraxGuard](https://github.com/shovo896/ThoraxGuard) — image-classification research prototype with a Flask API and Docker/AWS ECR workflow; not for clinical use.
+- [NeuroCardioTwin](https://github.com/shovo896/NeuroCardioTwin) — EEG/ECG research-support workflow with input validation, ONNX inference, and retrieval-grounded explanations; not for clinical use.
+- [Neural Semantic Matching Protocol](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) — resume analysis, skill-gap summary, career roadmap, and job-search integration.
+- [YouTube Sentiment Insights](https://github.com/shovo896/Youtube_Sentiment_Insights) — NLP experiments with a Flask API and browser extension.
+- [Code Documentation Search](https://github.com/shovo896/Code-Documentation-Search) — embedding-based retrieval over code repositories.
 
 </details>
 
-## Research & achievements
+## Technical stack
 
-| Work | Evidence |
-|:---|:---|
-| **Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation** — Rifat Bin Reza, Md Ahadul Haque Suvo, and Atair Rahman Alvi | Accepted in *Neuroscience Informatics* (Elsevier), 2026. [DOI](https://doi.org/10.1016/j.neuri.2026.100315) · [Journal quartile reference](https://www.scimagojr.com/journalsearch.php?q=21101257876&tip=sid) |
-| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** — A. Suvo, M. Azam, and S. Islam | Under review at *PLOS ONE*; bioRxiv preprint (posted Dec 22, 2026). [Preprint and DOI](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
-| **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** — Md Ahadul Haque Suvo and Mohana Chowdhury | First-author paper accepted at IEEE WIECON-ECE 2026. [Official conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
-| **ALTA 2026 Shared Task — Team BrainPool** | 9th worldwide on the official test leaderboard; score 0.8480. [Official leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task description](https://www.alta.asn.au/events/sharedtask2026/description.html) |
-| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
-| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
-
-## Courses and hands-on learning
-
-- Machine Learning and Deep Learning coursework through Phitron.
-- MLOps backend labs with FastAPI, PostgreSQL, and Redis.
-- SQL practice, MATLAB, and university avionics and signal-processing labs.
-
-I list coursework as learning experience; publications and project results are linked above for review.
-
----
+Python · PyTorch · TensorFlow/Keras · scikit-learn · FastAPI · Flask · Docker · AWS (EC2, S3, ECR) · MLflow · DVC · SQL · GitHub Actions · MATLAB
 
 For an engineering role or research collaboration, reach me through [LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) or [email](mailto:suvo10.info@gmail.com).
+
+## Contribution streak
+
+<!-- STREAK_START -->
+<h2 align="center">🔥 503-day coding streak</h2>
+<p align="center">
+  <a href="https://github.com/shovo896?tab=overview">
+    <img src="https://img.shields.io/badge/GITHUB%20CONTRIBUTIONS-503%20DAYS-EA580C?style=for-the-badge&labelColor=172033&logo=github&logoColor=white" alt="503-day GitHub contribution streak" width="300" />
+  </a>
+</p>
+<p align="center"><sub>Automatically refreshed from the GitHub contribution calendar every 6 hours.</sub></p>
+<!-- STREAK_END -->
