@@ -49,10 +49,10 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 
 | Area | Stack |
 |:---|:---|
-| **Languages & data** | Python · SQL · MATLAB |
+| **Languages & data** | Python · SQL · MATLAB · C#/.NET |
 | **ML & research** | PyTorch · TensorFlow/Keras · scikit-learn · wireless/CSI and beam prediction · PPG/ECG signals · NLP · time-series modeling · reinforcement learning · explainable ML |
-| **AI apps & APIs** | FastAPI · Flask · ONNX · RAG · Qwen3-0.6B · SQLite |
-| **MLOps & cloud** | Docker · GitHub Actions · MLflow · DVC · AWS EC2/S3/ECR |
+| **AI apps & APIs** | FastAPI · Flask · LangChain · LangGraph · RAG · ONNX · Qwen3-0.6B · SQLite |
+| **MLOps & cloud** | Docker · GitHub Actions · MLflow · DVC · AWS EC2/S3/ECR · vector databases (Pinecone) |
 | **HPC workflow** | Pawsey Setonix · Slurm · ROCm/HIP · AMD Instinct MI250X |
 
 For an engineering role or research collaboration, reach me through [LinkedIn](https://www.linkedin.com/in/ahadul-haque-shovo-071483379/) or [email](mailto:suvo10.info@gmail.com).
