@@ -25,28 +25,6 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 | **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | **Md Ahadul Haque Suvo** · Rifat Bin Reza · Saifur Rahman Sabuj | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
 | **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | Rifat Bin Reza · **Md Ahadul Haque Suvo** · Jia Uddin · Saifur Rahman Sabuj | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
 
-## Projects
-
-### Featured engineering projects
-
-| Project | What it delivers | Evidence |
-|:---|:---|:---|
-| [**TriageWeave**](https://github.com/shovo896/TriageWeave) | FastAPI support inbox that classifies ticket category, sentiment, and urgency, writes a short summary, and lets agents correct labels for feedback. Uses Qwen3-0.6B and SQLite. | [CI workflow](https://github.com/shovo896/TriageWeave/actions/workflows/ci-cd.yml) · [Example](https://github.com/shovo896/TriageWeave#example) |
-| [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | End-to-end ML service with data validation, drift reporting, model evaluation, FastAPI prediction UI, Docker, S3 model storage, and an EC2 deployment workflow. | [Build and deploy workflow](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
-| [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat for PDF/TXT files up to 25 MB, with local chunk storage, retrieval, a chat UI, Docker packaging, and an EC2 deployment workflow. | [Quick start and API examples](https://github.com/shovo896/Mindvault#quick-start) · [Deployment workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
-
-### Research and other projects
-
-| Project | Focus |
-|:---|:---|
-| [**PULSR-Aero**](https://github.com/shovo896/PULSR-Aero) | Synthetic doubly-selective OFDM receiver study; repository includes five-seed summary results and a verification script. [Results and protocol](https://github.com/shovo896/PULSR-Aero#inspect-the-results) |
-| [**SiteMamba**](https://github.com/shovo896/SiteMamba) | PPG heart-rate estimation research code with subject-independent evaluation. |
-| [**ThoraxGuard**](https://github.com/shovo896/ThoraxGuard) | Image-classification research prototype with a Flask API and Docker/AWS ECR workflow; not for clinical use. |
-| [**NeuroCardioTwin**](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support workflow with input validation, ONNX inference, and retrieval-grounded explanations; not for clinical use. |
-| [**Neural Semantic Matching Protocol**](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) | Resume analysis, skill-gap summary, career roadmap, and job-search integration. |
-| [**YouTube Sentiment Insights**](https://github.com/shovo896/Youtube_Sentiment_Insights) | NLP experiments with a Flask API and browser extension. |
-| [**Code Documentation Search**](https://github.com/shovo896/Code-Documentation-Search) | Embedding-based retrieval over code repositories. |
-
 ## Technical skills
 
 | Area | Stack |
