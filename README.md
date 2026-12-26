@@ -10,12 +10,24 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 
 | Achievement | Evidence |
 |:---|:---|
-| **Q1 Elsevier journal paper** | Co-author of “Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation,” accepted in *Neuroscience Informatics* (2026). [DOI](https://doi.org/10.1016/j.neuri.2026.100315) |
-| **ALTA 2026 Shared Task — 9th worldwide** | Team BrainPool; official test score **0.8480**. The work includes a reproducible Pawsey Setonix workflow using PyTorch, ROCm/HIP, AMD Instinct MI250X, Slurm, and Jupyter over SSH. [Leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task](https://www.alta.asn.au/events/sharedtask2026/description.html) · [Workflow repo](https://github.com/shovo896/ALTA-Pawsey-HPC-Workflow) |
+| **ALTA 2026 Shared Task — 9th worldwide** | Team BrainPool; official test score **0.8480**. Reproducible Pawsey Setonix workflow using PyTorch, ROCm/HIP, AMD Instinct MI250X, Slurm, and Jupyter over SSH. [Leaderboard](https://www.codabench.org/competitions/17681/#/results-tab) · [Task](https://www.alta.asn.au/events/sharedtask2026/description.html) · [Workflow repo](https://github.com/shovo896/ALTA-Pawsey-HPC-Workflow) |
 
 **Open to:** Junior and internship roles in ML/AI engineering, MLOps, data science, and research engineering.
 
-## Featured engineering projects
+## Papers
+
+| Paper | Status and link |
+|:---|:---|
+| **Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation** | Co-author; accepted in *Neuroscience Informatics* (Q1 Elsevier journal, 2026). [DOI](https://doi.org/10.1016/j.neuri.2026.100315) |
+| **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** | First-author paper accepted at IEEE WIECON-ECE 2026. [Conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
+| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** | Under review at *PLOS ONE*; bioRxiv v1 preprint. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
+| **GeoU-Depth: A Hybrid CNN–Attention Framework for Uncertainty-Aware and Explainable Monocular Depth Estimation** | alphaXiv v1 preprint (2026), with Ratan Mia and Saptwadwip Biswas. [Paper](https://www.alphaxiv.org/abs/2612.geou-depth-monocular-depth-estimation) |
+| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
+| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
+
+## Projects
+
+### Featured engineering projects
 
 | Project | What it delivers | Evidence |
 |:---|:---|:---|
@@ -23,27 +35,17 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 | [**Bisshaon Global Mobility Analyzer**](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer) | End-to-end ML service with data validation, drift reporting, model evaluation, FastAPI prediction UI, Docker, S3 model storage, and an EC2 deployment workflow. | [Build and deploy workflow](https://github.com/shovo896/Bisshaon-Global-Mobility-Analyzer/actions/workflows/ci-cd.yml) |
 | [**Mindvault**](https://github.com/shovo896/Mindvault) | Document-grounded chat for PDF/TXT files up to 25 MB, with local chunk storage, retrieval, a chat UI, Docker packaging, and an EC2 deployment workflow. | [Quick start and API examples](https://github.com/shovo896/Mindvault#quick-start) · [Deployment workflow](https://github.com/shovo896/Mindvault/actions/workflows/cicd.yaml) |
 
-## Research and papers
+### Research and other projects
 
-| Work | Status or evidence |
+| Project | Focus |
 |:---|:---|
-| [**PULSR-Aero**](https://github.com/shovo896/PULSR-Aero) | Synthetic doubly-selective OFDM receiver study. The repository reports five-seed summary results and a verification script. Its synthetic evaluation table reports BER 0.045427 vs. 0.048743, synthetic TDL-A BER 0.005492 vs. 0.008837, and soft-Viterbi BLER 0.194922 vs. 0.257422 against the listed matched-transformer baseline. [Results and protocol](https://github.com/shovo896/PULSR-Aero#inspect-the-results) |
-| [**Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting**](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) | First-author paper accepted at IEEE WIECON-ECE 2026; the repository includes the paper and ECG5000 experiment notebook. [Conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
+| [**PULSR-Aero**](https://github.com/shovo896/PULSR-Aero) | Synthetic doubly-selective OFDM receiver study; repository includes five-seed summary results and a verification script. [Results and protocol](https://github.com/shovo896/PULSR-Aero#inspect-the-results) |
 | [**SiteMamba**](https://github.com/shovo896/SiteMamba) | PPG heart-rate estimation research code with subject-independent evaluation. |
-| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** — A. Suvo, M. Azam, and S. Islam | Under review at *PLOS ONE*; bioRxiv v1 preprint. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
-| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
-| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
-
-<details>
-<summary><strong>More engineering projects</strong></summary>
-
-- [ThoraxGuard](https://github.com/shovo896/ThoraxGuard) — image-classification research prototype with a Flask API and Docker/AWS ECR workflow; not for clinical use.
-- [NeuroCardioTwin](https://github.com/shovo896/NeuroCardioTwin) — EEG/ECG research-support workflow with input validation, ONNX inference, and retrieval-grounded explanations; not for clinical use.
-- [Neural Semantic Matching Protocol](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) — resume analysis, skill-gap summary, career roadmap, and job-search integration.
-- [YouTube Sentiment Insights](https://github.com/shovo896/Youtube_Sentiment_Insights) — NLP experiments with a Flask API and browser extension.
-- [Code Documentation Search](https://github.com/shovo896/Code-Documentation-Search) — embedding-based retrieval over code repositories.
-
-</details>
+| [**ThoraxGuard**](https://github.com/shovo896/ThoraxGuard) | Image-classification research prototype with a Flask API and Docker/AWS ECR workflow; not for clinical use. |
+| [**NeuroCardioTwin**](https://github.com/shovo896/NeuroCardioTwin) | EEG/ECG research-support workflow with input validation, ONNX inference, and retrieval-grounded explanations; not for clinical use. |
+| [**Neural Semantic Matching Protocol**](https://github.com/shovo896/Neural_Semantic-matching-Protocol-for-Real-time-Job-Interoperability) | Resume analysis, skill-gap summary, career roadmap, and job-search integration. |
+| [**YouTube Sentiment Insights**](https://github.com/shovo896/Youtube_Sentiment_Insights) | NLP experiments with a Flask API and browser extension. |
+| [**Code Documentation Search**](https://github.com/shovo896/Code-Documentation-Search) | Embedding-based retrieval over code repositories. |
 
 ## Technical skills
 
