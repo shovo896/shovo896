@@ -16,14 +16,14 @@ Avionics Engineering undergraduate at Aviation and Aerospace University Banglade
 
 ## Papers
 
-| Paper | Status and link |
-|:---|:---|
-| **Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation** | Co-author; accepted in *Neuroscience Informatics* (Q1 Elsevier journal, 2026). [DOI](https://doi.org/10.1016/j.neuri.2026.100315) |
-| **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** | First-author paper accepted at IEEE WIECON-ECE 2026. [Conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
-| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** | Under review at *PLOS ONE*; bioRxiv v1 preprint. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
-| **GeoU-Depth: A Hybrid CNN–Attention Framework for Uncertainty-Aware and Explainable Monocular Depth Estimation** | alphaXiv v1 preprint (2026), with Ratan Mia and Saptwadwip Biswas. [Paper](https://www.alphaxiv.org/abs/2612.geou-depth-monocular-depth-estimation) |
-| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
-| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
+| Paper | Authors | Status and link |
+|:---|:---|:---|
+| **Explainable Stacking for Multiclass Sleep-Disorder Classification: A Leakage-Controlled Evaluation** | Rifat Bin Reza · **Md Ahadul Haque Suvo** · Atair Rahman Alvi | Accepted in *Neuroscience Informatics* (Q1 Elsevier journal, 2026). [DOI](https://doi.org/10.1016/j.neuri.2026.100315) |
+| **Bellman-Guided Warm-Start Search for LSTM Configuration in ECG Forecasting** | **Md. Ahadul Haque Suvo** · Mohana Chowdhury | First-author paper accepted at IEEE WIECON-ECE 2026. [Conference program](https://wiecon-ece.org/wp-content/uploads/2026/10/IEEE_WIECON-ECE_2026_Detailed_Session_Schedule.pdf#page=23) · [Paper and code](https://github.com/shovo896/Bellman-Guided-warm-search-for-ECG-forcasting-) |
+| **Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation** | **Md Ahadul Haque Suvo** · Mubin Azam · Mohammad Samiul Islam | Under review at *PLOS ONE*; bioRxiv v1 preprint. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.14.773050v1) |
+| **GeoU-Depth: A Hybrid CNN–Attention Framework for Uncertainty-Aware and Explainable Monocular Depth Estimation** | **Ahadul Haque Shovo** · Ratan Mia · Saptwadwip Biswas | alphaXiv v1 preprint (2026). [Paper](https://www.alphaxiv.org/abs/2612.geou-depth-monocular-depth-estimation) |
+| **Residual-Calibrated Multimodal Spatiotemporal Learning for Future Beam Prediction** | **Md Ahadul Haque Suvo** · Rifat Bin Reza · Saifur Rahman Sabuj | [arXiv preprint](https://arxiv.org/abs/2610.33892) |
+| **Efficient Multimodal Beam Prediction for Real-World 6G UAV Communications via Image-Position-Synthetic Fusion** | Rifat Bin Reza · **Md Ahadul Haque Suvo** · Jia Uddin · Saifur Rahman Sabuj | [arXiv preprint](https://arxiv.org/abs/2610.14593) |
 
 ## Projects
 
